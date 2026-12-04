@@ -4,7 +4,7 @@ A free one-shot for four 1st-level heroes, about 4 to 5 hours. Fifth edition, 20
 
 The archmage is dead. The stairs are gone. The cages are open. And one minute in the wrong room costs a month.
 
-**Page:** https://deadpoolcode1.github.io/valdrans-tower/
+**Page:** https://deadpoolcode1.github.io/valdrans-tower/ | **itch.io:** https://ilanganor.itch.io/valdrans-tower
 
 ## Downloads
 
