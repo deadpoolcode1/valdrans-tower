@@ -7,14 +7,30 @@ version: "1.0"
 
 ## Overview
 
-An archmage invites the heroes to a ceremony in his tower. Minutes before it starts, his experiment
-explodes. The archmage is dead, the stairs are gone and the cages in the tower are open. The heroes
-have one goal: **get out alive**, through the servants' exit in the cellar, past the thing the
-archmage built to guard it.
+> *Tonight you become an archmage's apprentice. In three minutes he will be dead.*
 
-On the way they find out who Valdran really was, a little at a time, through notes, journals and the
-creatures he kept. Nobody tells them. The adventure never says whether he was good or evil. The
-players decide.
+Valdran is the greatest wizard in the valley. He paid for the temple's new roof. He bought a thief out
+of prison. He chose one young wizard from a hundred applicants and wrote them kind letters. Tonight, in
+his tower on the hill, he makes that wizard his apprentice, and their friends are invited to watch.
+
+He is testing one last thing before the ceremony. "Interesting... if I increase it just slightly..."
+
+The explosion kills him. The stairs fall. And every cage in the tower opens.
+
+The heroes have one goal: **get out alive**. The only way is down, through the ruins of a genius: a
+library of forbidden notes, a greenhouse where living roots hold a screaming sprite, a burning
+laboratory with six potions and one dead girl, a hall where gravity turns over. In the cellar, at the
+only door out, something that used to be a man is waiting. It hums a soldier's marching song.
+
+Every room tells them a little more about Valdran. A kind note. A cage. A feeding chart with a column
+headed "Response to infusion". Nobody ever tells them whether he was a monster. They decide. And when they
+finally walk out into the morning air, they find out what the Gravity Hall cost them.
+
+::: table-story
+**At our table.** Our players found the apprentice dead on the floor of the burning laboratory. They
+picked her up and carried her body down through the tower rather than leave her behind. Nobody asked
+them to.
+:::
 
 | | |
 | --- | --- |
@@ -666,6 +682,19 @@ Read these aloud, or print and cut them out.
 **Map.** The battle map is original work, made for this adventure. It comes as a PNG image (50 pixels per
 5-foot square) and a Universal VTT file (`.dd2vtt`) with walls and doors for Foundry VTT, Owlbear Rodeo,
 Roll20 and other virtual tabletops. The player map has no labels, traps or secrets on it.
+
+**Art.** The cover and chapter paintings and engravings are public domain works:
+
+- Joseph Wright of Derby, The Alchemist Discovering Phosphorus, 1771. Public domain, via Wikimedia Commons.
+- Joseph Wright of Derby, An Experiment on a Bird in the Air Pump, 1768. Public domain, via Wikimedia Commons.
+- Giovanni Battista Piranesi, The Drawbridge, Carceri plate VII, 1761. Public domain, via Wikimedia Commons.
+- Giovanni Battista Piranesi, The Gothic Arch, Carceri plate XIV, 1761 (The Met, CC0). CC0, via Wikimedia Commons.
+- Giovanni Battista Piranesi, The Well, Carceri plate XIII, 1761 (The Met, CC0). CC0, via Wikimedia Commons.
+- Caspar David Friedrich, The Abbey in the Oakwood, 1809 to 1810. Public domain, via Wikimedia Commons.
+- John Anster Fitzgerald, The Captive Robin, about 1864. Public domain, via Wikimedia Commons.
+- David Teniers the Younger, The Alchemist, about 1650 (Mauritshuis). Public domain, via Wikimedia Commons.
+
+The handouts, Valdran's sigil and the battle map are original art made for this adventure.
 
 **License.** This adventure is released under the Creative Commons Attribution 4.0 International License
 (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, also commercially,
