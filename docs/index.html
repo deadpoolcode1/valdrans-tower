@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ruins of Valdran's Tower: a free level 1 one-shot for 5E</title>
+<meta name="description" content="A free one-shot dungeon escape for four 1st-level heroes. The archmage is dead, the cages are open, and one minute in the wrong room costs a month. PDF, battle map, VTT files and a Foundry module.">
+<meta property="og:title" content="The Ruins of Valdran's Tower">
+<meta property="og:description" content="A free level 1 one-shot for 5E (2024). The archmage is dead, the cages are open, and one minute in the wrong room costs a month.">
+<meta property="og:image" content="https://deadpoolcode1.github.io/valdrans-tower/cover.png">
+<style>
+:root{--ink:#f3e3c3;--dim:#b9ab90;--red:#8e2a2a;--bg:#151318;--card:#1f1c22}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif;line-height:1.55}
+a{color:#f0c47a}
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 20px;
+background:linear-gradient(rgba(21,19,24,.55),rgba(21,19,24,.95)),url(room-gravity.png) center/cover}
+.hero h1{font-size:clamp(40px,7vw,80px);margin:0;font-variant:small-caps;letter-spacing:2px;line-height:1.05;text-shadow:0 4px 20px #000}
+.hero p.tag{font-size:clamp(18px,2.4vw,24px);font-style:italic;max-width:720px;margin:22px auto 34px;color:var(--ink)}
+.btn{display:inline-block;padding:14px 26px;margin:6px;border-radius:6px;background:var(--red);color:#fff;text-decoration:none;font-size:18px;border:1px solid #c26a4a}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--dim)}
+.meta{color:var(--dim);font-size:15px;margin-top:18px}
+section{max-width:980px;margin:0 auto;padding:60px 22px}
+h2{font-variant:small-caps;font-size:34px;margin:0 0 18px;color:#f0c47a;letter-spacing:1px}
+.read{background:var(--card);border-left:4px solid var(--red);padding:18px 24px;font-style:italic;font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:var(--card);border-radius:8px;padding:20px}
+.card h3{margin:0 0 6px;color:#f0c47a;font-size:19px}
+.card p{margin:0;color:var(--dim)}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.rooms img{width:100%;border-radius:6px;display:block}
+.rooms figcaption{color:var(--dim);font-size:15px;margin-top:6px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media (max-width:760px){.split{grid-template-columns:1fr}}
+.split img{width:100%;border-radius:6px}
+ul.files{padding-left:20px} ul.files li{margin:6px 0}
+code{background:#000;padding:2px 6px;border-radius:4px;font-size:14px;word-break:break-all}
+footer{color:var(--dim);font-size:14px;text-align:center;padding:40px 20px 60px;border-top:1px solid #2c2830}
+</style>
+</head>
+<body>
+
+<div class="hero"><div>
+  <h1>The Ruins of<br>Valdran's Tower</h1>
+  <p class="tag">The archmage is dead. The stairs are gone. The cages are open.<br>And one minute in the wrong room costs a month.</p>
+  <a class="btn" href="https://github.com/deadpoolcode1/valdrans-tower/releases/latest/download/valdrans-tower.pdf">Download the adventure (PDF)</a>
+  <a class="btn alt" href="https://github.com/deadpoolcode1/valdrans-tower/releases/latest/download/valdrans-tower-map-pack.zip">Map pack</a>
+  <a class="btn alt" href="#foundry">Foundry VTT module</a>
+  <div class="meta">Free one-shot for four 1st-level heroes, 4 to 5 hours. Fifth edition, 2024 rules. CC-BY-4.0.</div>
+</div></div>
+
+<section>
+  <h2>The night of the ceremony</h2>
+  <div class="read">You wait in the antechamber beside Valdran's laboratory. Through the door you hear his calm, curious voice: "Interesting... if I increase it just slightly..." A white flash. A deafening explosion.</div>
+  <p>The heroes were invited to see a young wizard become the archmage's apprentice. Now Valdran is dead, the tower is falling apart, and everything he kept locked away is loose. The only way out is the servants' exit in the cellar, past the thing he built to guard it.</p>
+  <p>On the way down they find out who Valdran really was, one note and one cage at a time. Nobody tells them whether he was good or evil. Your players decide.</p>
+</section>
+
+<section>
+  <h2>Why your table will remember it</h2>
+  <div class="grid">
+    <div class="card"><h3>Level 7 toys, once</h3><p>Prototype wands and potions with one or two charges. Your 1st-level party gets to throw a fireball or turn the boss into a sheep. The arguments about when are half the fun.</p></div>
+    <div class="card"><h3>Spectacles instead of Arcana</h3><p>The wizard spends an action to read what a magic item does, right down to Valdran's warnings. In combat, that action hurts.</p></div>
+    <div class="card"><h3>Four real choices</h3><p>Free the goblin. Revive the apprentice or keep the only resurrection potion. Pick one item from the Vault. Kill the guardian, or find out who it used to be.</p></div>
+    <div class="card"><h3>A twist they solve themselves</h3><p>The Gravity Hall bends time. The clues are there in every room after it. The last scene only confirms what the sharpest player already guessed.</p></div>
+    <div class="card"><h3>Failure changes the path</h3><p>Falls and failed checks cost hit points and items, not lives. A hidden Collapse Clock keeps a stalled table moving.</p></div>
+    <div class="card"><h3>Easy to run</h3><p>Every room is self-contained: read-aloud, every check and DC, stat blocks and item cards right there. Plus a one-page cheat sheet and printable handouts.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Ten rooms, one way out</h2>
+  <div class="rooms">
+    <figure style="margin:0"><img src="room-gravity.png" alt="The Gravity Hall"><figcaption>The Gravity Hall. Step in, and the floor becomes the ceiling.</figcaption></figure>
+    <figure style="margin:0"><img src="room-greenhouse.png" alt="The Greenhouse"><figcaption>The Greenhouse. A sprite screams for help in a cage of roots.</figcaption></figure>
+    <figure style="margin:0"><img src="room-cellar.png" alt="The Cellar"><figcaption>The Cellar. Daylight at the gate, and something breathing in the dark.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <img src="map-small.png" alt="The full battle map">
+    <div>
+      <h2>What you get</h2>
+      <ul class="files">
+        <li><a href="https://github.com/deadpoolcode1/valdrans-tower/releases/latest/download/valdrans-tower.pdf">The adventure</a>, a 19-page PDF with the keyed GM map, cheat sheet and handouts.</li>
+        <li><a href="https://github.com/deadpoolcode1/valdrans-tower/releases/latest/download/valdrans-tower-map-pack.zip">The map pack</a>: the original battle map (44 x 63 squares, 50 px each) with and without grid, a keyed GM map, and a Universal VTT file (.dd2vtt) with walls and doors for Owlbear Rodeo, Roll20 and others.</li>
+        <li id="foundry">A <strong>Foundry VTT module</strong> for dnd5e: the scene with walls and doors, every monster and NPC, the full journal and GM roll buttons. In Foundry, go to Add-on Modules, Install Module, and paste this manifest URL:<br><code>https://github.com/deadpoolcode1/valdrans-tower/releases/latest/download/module.json</code></li>
+      </ul>
+      <p>The player map has no labels, traps or secrets on it, so you can share it freely.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>The Ruins of Valdran's Tower by Ilan Ganor. Released under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>: share it, change it, run it at your table or your convention.</p>
+  <p>This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">dndbeyond.com/srd</a>. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License. Not affiliated with or endorsed by Wizards of the Coast.</p>
+  <p>Ran it? Tell me how it went: <a href="https://github.com/deadpoolcode1/valdrans-tower/issues">open an issue</a>.</p>
+</footer>
+</body>
+</html>
